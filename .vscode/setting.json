@@ -1,0 +1,10 @@
+{
+    "files.associations":{
+        "*md":"markdown"
+    },
+    "markdown.preview.breaks":true,
+    "markdown.preview.fontFamily":"Inter",
+    "markdown.preview.fontSize":14,
+    "markdown.preview.scrollEditorWithPreview":true,
+    "markdown.preview.scrollPreviewWithEditor":true
+}
