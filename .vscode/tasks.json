@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: gcc.exe build active file", // 任务的名字
+            "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe", // 编译器命令
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g", // <-- 添加 -g 参数以生成调试信息
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe" // 输出的可执行文件名
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "compiler: C:\\msys64\\ucrt64\\bin\\gcc.exe"
+        }
+    ]
+}
